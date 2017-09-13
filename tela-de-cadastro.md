@@ -1,0 +1,1 @@
+tem informaçoes, tais como , ID, Nome, Situação cadastral, nesta aba conte inativo e ativo, CPF, RG, Telefone, Celular, Email, e informaçoes complementares.
